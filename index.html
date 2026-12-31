@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+  <title>Air Hockey Neon</title>
+  <link rel="stylesheet" href="./style.css" />
+  <script src="./sandbox-shim.js"></script>
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="hud">
+      <div class="hud-left">
+        <div class="pill"><span class="lbl">YOU</span><span id="pVal">0</span></div>
+        <div class="pill"><span class="lbl">CPU</span><span id="aiVal">0</span></div>
+      </div>
+      <div class="hud-right">
+        <div class="pill"><span class="lbl">WINS</span><span id="winVal">0</span></div>
+        <button id="muteBtn" class="icon-btn" type="button">SFX</button>
+      </div>
+    </div>
+    <div id="overlay" class="overlay">
+      <div class="card">
+        <h1 id="ovTitle">AIR HOCKEY NEON</h1>
+        <p id="ovSub">Lightning-fast neon air hockey! Smash the glowing puck into the opponent's goal with crisp mallet physics. First to 7 goals wins!</p>
+        <div class="controls-hint">Move Mouse or Drag Finger on your half of the rink to strike</div>
+        <div class="btn-row">
+          <button id="playBtn" class="btn primary" type="button">DROP PUCK</button>
+          <button id="adBtn" class="btn gold hidden" type="button">HEAD START +2 (AD)</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="./ads.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
